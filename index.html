@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FURKAN</title>
+</head>
+<body>
+    <h1>Dünya Tekstil Problemleri Ve Çözümleri </h1>
+</body>
+<section class="pricing-section">
+  <div class="container">  
+    <div class="card-container">
+      <div class="card">
+        <h3>Amaçlarımız</h3>
+        <ul>
+          <li>İnsanların bu konuda bilinçlenmesi</li>
+          <li>Devletlerin ve Kurumların bu konu için projeler başlatması ve yürütmesi
+        
+          </li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Kurucu:</h3>
+        <ul>
+          <li>Furkan Yuvacı</li>
+        
+        
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Yardım Ve Destek</h3>
+        <ul>
+          <li>İstem Koleji
+          </li>
+          <li>CodingSpace</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</html>
+<!doctype html>
+<html lang="tr">
+  <!-- Bizimle İletişime Geçin Bölümü -->
+<section class="contact-section">
+  <div class="container" style="display:flex; flex-wrap:wrap; gap:20px;">
+    <!-- Sol taraf: metin -->
+    <div style="flex:1; min-width:250px;">
+      <h2>Bize Ulaşın</h2>
+      <p>Her türlü soru, öneri veya iş birliği için bize aşağıdaki yöntemlerle ulaşabilirsiniz.</p>
+      <p>Email: furkansanime@gmail.com</p>
+      <p>Telefon: +90 551 893 29 79</p>
+    </div>
+
+    <!-- Sağ taraf: Harita -->
+    <div style="flex:1; min-width:250px;">
+      <!-- Örnek iframe Google Maps veya statik img -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387190.279914225!2d-74.259867!3d40.697670!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c250b5a8dcb2b7%3A0x54e2f7a4fae64!2sNew%20York!5e0!3m2!1str!2str!4v1695219251234!5m2!1str!2str"
+        width="100%" height="250" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:space-between; margin-bottom:10px;">
+      <div>
+        <h3>Hızlı Linkler</h3>
+        <ul>
+          <li><a href="#problems">Sorunlar</a></li>
+          <li><a href="#lca">Araçlar</a></li>
+          <li><a href="#wizard">Projeler</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>İletişim</h3>
+        <p>Email:furkansanime@gmail.com</p>
+        <p>Telefon: +90 551 893 29 79</p>
+      </div>
+      <div>
+        </ul>
+      </div>
+    </div>
+    <div style="text-align:center; font-size:13px; color:var(--muted);">
+      © 2025 Site detayları — Tüm haklarıyla saklıdır.
+    </div>
+  </div>
+</footer>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dünya Tekstil Sorunları — Kapsamlı Kaynak & Proje Kılavuzu</title>
+  <meta name="description" content="Tekstil endüstrisinin küresel sorunları, etkileri, uygulamalı çözümler, proje fikirleri, LCA araçları ve veri araç setleri — detaylı rehber ve interaktif araçlarla.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Harita ve grafik kütüphaneleri (CDN) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    :root{--bg:#071028;--panel:#071827;--muted:#9aa4b2;--accent:#00c2a8;--glass:rgba(255,255,255,0.03);--maxw:1200px;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#041225 0%, #071827 100%);color:#e6eef6}
+    .container{max-width:var(--maxw);margin:28px auto;padding:20px}
+
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#3dd6c2);display:grid;place-items:center;color:#042027;font-weight:800}
+    h1{margin:0;font-size:20px}
+    .subtitle{color:var(--muted);margin-top:4px}
+
+    nav{margin-left:auto;display:flex;gap:10px;align-items:center}
+    nav button{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:8px 12px;border-radius:8px;cursor:pointer}
+    .lang-toggle{display:flex;gap:6px}
+
+    .hero{margin-top:18px;padding:18px;border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);display:flex;gap:20px}
+    .hero .left{flex:1}
+    .hero .right{width:360px}
+    .cta{margin-top:12px}
+    .btn-primary{background:var(--accent);color:#042027;padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:600}
+
+    .grid{display:grid;grid-template-columns:1fr 380px;gap:18px;margin-top:18px}
+    main{background:var(--panel);padding:16px;border-radius:12px}
+    aside{padding:12px;border-radius:12px}
+
+    .section{margin-bottom:14px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.015),transparent);padding:12px;border-radius:10px}
+    h2{margin:6px 0 10px}
+    p.lead{color:var(--muted)}
+
+    .problems{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .problem{padding:12px;border-radius:10px;background:rgba(2,6,20,0.6)}
+    .problem h3{margin:0 0 6px}
+    .kpis{color:var(--muted);font-size:13px;margin-top:8px}
+
+    #map{height:260px;border-radius:10px}
+    .small{font-size:13px;color:var(--muted)}
+
+    .wizard{display:grid;gap:10px}
+    .step{padding:12px;border-radius:8px;background:rgba(255,255,255,0.02)}
+
+    .list{list-style:none;padding:0;margin:0}
+    .list li{padding:8px;border-radius:8px;margin-bottom:8px;background:rgba(3,7,16,0.6)}
+
+    .tools{display:grid;gap:10px}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* responsive */
+    @media (max-width:980px){.grid{grid-template-columns:1fr}.hero{flex-direction:column}.hero .right{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="container">
+  <!-- Mevcut tüm içerik -->
+  
+  <!-- Üç Sarı Kart Bölümü -->
+  <section class="pricing-section">
+  </section>
+
+  <!-- Görev Bölümü -->
+  <section class="task-section">
+  </section>
+</div>
+
+    <header>
+      <div style="display:flex;gap:12px;align-items:center">
+        <div class="logo">TS</div>
+        <div>
+          <h1>Dünya Tekstil Sorunları — Kapsamlı Rehber</h1>
+          <div class="subtitle">Sorun analizi, uygulanabilir fikirler, araçlar, proje planlayıcı ve veri destekli karar verme.</div>
+        </div>
+      </div>
+
+      <nav>
+        <div class="lang-toggle">
+          <button id="btnTr">TR</button>
+          <button id=""btnEn>EN</button>
+        </div>
+      
+        <button id="scrollProblems">Sorunlar</button>
+        <button id="scrollTools">Araçlar</button>
+        <button id="downloadZip">İndir (paket)</button>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="left">
+        <h2>Amacımız</h2>
+        <p class="lead">Bu tek sayfalık uygulama, tekstil sektörünün su, kimyasal risk, atık döngüsü, işçi hakları ve karbon emisyonları gibi temel sorunlarını derinlemesine ele alır; ayrıca proje fikirleri, ölçülebilir KPI'lar ve uygulama adımları sunar.</p>
+
+        <div style="display:flex;gap:8px;margin-top:10px">
+          <button class="btn-primary" id="startWizard">Proje Oluştur</button>
+          <button class="btn-primary" id="openCalculator" style="background:#2b3440">LCA Hesaplayıcı</button>
+        </div>
+
+        <div style="margin-top:12px" class="small">Not: Sayfadaki tüm sayı ve faktörler örnek amaçlıdır. Gerçek LCA/istatistik verileri için güncel kaynaklarla doğrulayın.</div>
+      </div>
+      <div class="right">
+        <div class="card">
+          <h3>Hızlı özet</h3>
+          <ul class="list" style="margin-top:8px">
+            <li><strong>Su:</strong> Üretimde yoğun kullanım, deşarj sorunları.</li>
+            <li><strong>Kimyasallar:</strong> Boyama ve terbiye süreçleri toksik atık oluşturabilir.</li>
+            <li><strong>Atık:</strong> Düşük geri dönüşüm oranı ve tekstil atıklarının depolanması.</li>
+            <li><strong>İşçi hakları:</strong> Ücret, güvenlik ve şeffaflık eksiklikleri.</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:10px">
+          <h3>Kaynak tipi</h3>
+          <p class="small">Bu proje demo amaçlı bir statik sayfadır; canlı veri bağlantısı isterseniz REST API entegrasyonu yapabiliriz.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <main>
+
+        <!-- Sorunlar: detaylı kartlar -->
+        <section id="problems" class="section card">
+          <h2>Daha ayrıntılı küresel sorunlar</h2>
+          <p class="lead">Her sorun için: tanım, nedenleri, çevresel & sosyal etkiler, kısa ve orta vadeli çözüm önerileri, izleme metrikleri (KPI) ve örnek proje fikirleri bulunur.</p>
+
+          <div class="problems" style="margin-top:12px">
+            <div class="problem">
+              <h3>1) Aşırı su kullanımı & su kirliliği</h3>
+              <p>Pamuk üretimi, boya ve terbiye süreçleri yüksek miktarda tatlı su kullanır ve kirli su çıkışı olur.</p>
+              <div class="kpis"><strong>Ölçülebilirler:</strong> m³ su/kg ürün, arıtma verimi (%), geri kazanım oranı (%)</div>
+              <div style="margin-top:8px"><strong>Hızlı çözümler:</strong>
+                <ul style="margin:6px 0 0 16px">
+                  <li>Kapalı devre yıkama pilotları</li>
+                  <li>Enzim ve düşük-su boyama teknikleri (kiralama modeliyle)</li>
+                  <li>Bölgesel su geri kazanım tesisleri</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="problem">
+              <h3>2) Zararlı kimyasallar</h3>
+              <p>Boyama/terbiye işlemleri ağır metal ve solvent içerebilir; çöp sahalarına sızma ve işçi sağlığı riski vardır.</p>
+              <div class="kpis">KPI: toksik madde konsantrasyonları (mg/L), güvenli kimyasal listesine uygunluk</div>
+              <div style="margin-top:8px"><strong>Öneriler:</strong>
+                <ul style="margin:6px 0 0 16px">
+                  <li>Sağlığa daha güvenli alternatif kimyasallar kullanımı</li>
+                  <li>Atık su ön arıtma ve kimyasal dönüştürme</li>
+                  <li>Kimyasal envanter yönetimi (Açık veri CSV şablonu)</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="problem">
+              <h3>3) Tekstil atıkları & düşük döngüsellik</h3>
+              <p>Hızlı moda ve düşük onarım oranları, çöp sahalarına büyük hacim gönderir.</p>
+              <div class="kpis">KPI: geri dönüşüm oranı (%), ürün yaşam süresi (yıl), tamir sayısı</div>
+              <div style="margin-top:8px"><strong>Çözüm fikirleri:</strong>
+                <ul style="margin:6px 0 0 16px">
+                  <li>Modüler tasarım ve değiştirilebilir parçalar</li>
+                  <li>Sektörel geri dönüştürme kooperatifleri</li>
+                  <li>Ürün-geri dönüşüm teşvik programları</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="problem">
+              <h3>4) Düşük ücretler ve güvencesiz işçilik</h3>
+              <p>Tedarik zincirinin bazı kademelerindeki şeffaflık eksikliği, kötü çalışma koşullarıyla sonuçlanır.</p>
+              <div class="kpis">KPI: ücret/yaşam maliyeti oranı, iş güvenliği rapor sayısı, tedarikçi denetimleri</div>
+              <div style="margin-top:8px"><strong>Müdahale:</strong>
+                <ul style="margin:6px 0 0 16px">
+                  <li>İşçi-temelli doğrulama ve anonim röportaj programları</li>
+                  <li>Adil tedarik sözleşmeleri ve eğitim programları</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Çözümler & proje fikirleri detay -->
+        <section class="section card">
+          <h2>Uygulanabilir çözümler ve proje paketleri</h2>
+          <p class="lead">Her çözüm için örnek uygulama adımları, gereken paydaşlar ve kabaca maliyet/timeline rehberi eklenmiştir.</p>
+
+          <div style="display:grid;gap:10px;margin-top:10px">
+            <div>
+              <h3>Geri dönüştürülmüş hammadde tedarik kooperatifi (örnek proje)</h3>
+              <ol style="margin:6px 0 0 16px">
+                <li>Aşama 1: Yerel toplama & kalite ayıklama (3–6 ay)</li>
+                <li>Aşama 2: Ayrıştırma & küçük ölçekli mekanik dönüştürme (6–12 ay)</li>
+                <li>Aşama 3: Satış/marka bağlantıları ve kalite sertifikasyonu (12–18 ay)</li>
+              </ol>
+              <div class="small" style="margin-top:6px">Gerekli paydaşlar: belediye, sivil toplum, üreticiler, finansal kuruluşlar.</div>
+            </div>
+
+            <div>
+              <h3>Enzim destekli düşük-su boyama kiralama modeli</h3>
+              <p style="margin:6px 0">Küçük üreticilere makineler + eğitim + kimyasal yönetimi sağlayan aylık abonelik.</p>
+            </div>
+
+            <div>
+              <h3>İşçi-temelli doğrulama haritası</h3>
+              <p>Anonim saha röportajları, açık veri panosu ve öneri raporları ile markalar için tedarikçi değerlendirmesi.</p>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Proje Oluşturucu (wizard) -->
+        <section class="section card">
+          <h2>Proje Oluşturucu</h2>
+          <p class="lead">Adım adım projeni tanımla, maliyet tahmini al, KPI belirle ve çıktı olarak JSON/CSV/PDF indir.</p>
+
+          <div class="wizard" id="wizard">
+            <div class="step" data-step="1">
+              <strong>Adım 1 — Proje bilgileri</strong>
+              <div style="margin-top:8px">
+                <input id="projName" placeholder="Proje adı" style="width:100%;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+                <textarea id="projDesc" placeholder="Kısa açıklama" style="width:100%;margin-top:8px;padding:8px;border-radius:8px;background:transparent;color:inherit" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div class="step" data-step="2">
+              <strong>Adım 2 — Hedef sorunlar</strong>
+              <div style="margin-top:8px">
+                <label><input type="checkbox" class="projTarget" value="su"> Su & kirlilik</label><br>
+                <label><input type="checkbox" class="projTarget" value="kim"> Kimyasal risk</label><br>
+                <label><input type="checkbox" class="projTarget" value="atiks"> Atık & geri dönüşüm</label><br>
+                <label><input type="checkbox" class="projTarget" value="izin"> İşçi hakları</label>
+              </div>
+            </div>
+
+            <div class="step" data-step="3">
+              <strong>Adım 3 — Kaynak ve tahmini maliyet</strong>
+              <div style="margin-top:8px">
+                <input id="estCost" placeholder="Tahmini maliyet (TL veya USD)" style="width:100%;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+                <div class="small" style="margin-top:6px">Not: Bu hesaplama kaba tahmindir; detaylı bütçe için finansal model gereklidir.</div>
+              </div>
+            </div>
+
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <button class="btn-primary" id="saveProject">Projeyi Kaydet</button>
+              <button class="btn-primary" id="exportJSON" style="background:#2b3440">JSON indir</button>
+              <button class="btn-primary" id="exportCSV" style="background:#2b3440">CSV indir</button>
+            </div>
+
+          </div>
+
+          <div id="projectsList" style="margin-top:12px"></div>
+        </section>
+
+        <!-- LCA Hesaplayıcı -->
+        <section id="lca" class="section card">
+          <h2>LCA / Basit Etki Hesaplayıcı</h2>
+          <p class="lead">Kumaş tipi, kilogram ve üretim süreci gibi girdilerle kaba çevresel etki tahmini alın. *Varsayılan değerler örnektir; güncel LCA verileri ile değiştiriniz.*</p>
+
+          <div style="display:grid;gap:8px;margin-top:8px">
+            <label>Kumaş tipi:
+              <select id="fiberType" style="width:100%;padding:8px;border-radius:8px;background:transparent;color:inherit">
+                <option value="cotton">Pamuk</option>
+                <option value="poly">Polyester</option>
+                <option value="blend">Karışım</option>
+              </select>
+            </label>
+            <label>Ürün ağırlığı (kg): <input id="kgInput" type="number" min="0" step="0.01" value="1" style="width:100%;padding:8px;border-radius:8px;background:transparent;color:inherit"></label>
+            <label>Su faktörü (L/kg) — (varsayılan örnek): <input id="waterFactor" type="number" value="1000" style="width:100%;padding:8px;border-radius:8px;background:transparent;color:inherit"></label>
+            <label>CO₂ faktörü (kg CO₂e/kg) — (örnek): <input id="co2Factor" type="number" value="3.5" step="0.1" style="width:100%;padding:8px;border-radius:8px;background:transparent;color:inherit"></label>
+            <div style="display:flex;gap:8px"><button class="btn-primary" id="calcLCA">Hesapla</button><div id="lcaResult" style="align-self:center;margin-left:6px;color:var(--muted)"></div></div>
+          </div>
+        </section>
+
+        <!-- Grafik ve veri görselleştirme -->
+        <section id="charts" class="section card">
+          <h2>Örnek Veri Görselleştirme</h2>
+          <p class="lead">Sayfa demo verileriyle gösterim yapar. Gerçek veri yüklemek için 'CSV yükle' kullanın.</p>
+          <div style="display:grid;gap:8px">
+            <input type="file" id="csvUpload" accept=".csv" style="color:var(--muted)">
+            <p class="small">Demo veriler: Su, Kimya, Atık, Emisyon (CSV yüklemeden önce gösteriliyor)</p>
+            <canvas id="impactChart" style="max-height:300px"></canvas>
+          </div>
+        </section>
+
+        <!-- Vaka çalışmaları -->
+        <section class="section card">
+          <h2>Örnek Vaka Çalışmaları</h2>
+          <div style="display:grid;gap:8px">
+            <div class="card">
+              <strong>Case A — Bölgesel tekstil geri dönüşüm pilotu</strong>
+              <p class="small">Özet: Bölgesel toplama, mekanik ayrıştırma, küçük ölçekli filaman üretimi. Sonuç: ilk yılda %25 geri dönüşüm artışı (örnek veri).</p>
+            </div>
+            <div class="card">
+              <strong>Case B — Enzim tabanlı boyamada su tasarrufu</strong>
+              <p class="small">Özet: Abonelik modelinde 10 küçük atölyeye enzim makineleri verildi; su tüketiminde düşüş ölçüldü.</p>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3>Araçlar & Hızlı Erişim</h3>
+          <div style="display:grid;gap:8px;margin-top:8px">
+            <button class="btn-primary" id="openMap" style="background:#16323a">Interaktif Harita</button>
+            <button class="btn-primary" id="showResources" style="background:#16323a">Kaynak Listesi</button>
+            <button class="btn-primary" id="toggleDark" style="background:#16323a">Koyu/Tercih</button>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:10px">
+          <h3>Harita Örneği</h3>
+          <div id="map"></div>
+          <div class="small" style="margin-top:6px">Örnek veri: geri dönüşüm merkezleri ve pilot atölye konumları.</div>
+        </div>
+
+        <div class="card" style="margin-top:10px">
+          <h3>Kaydet & İhracat</h3>
+          <p class="small">Projeleri tarayıcıda saklayın, JSON/CSV/PDF olarak indirin.</p>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <button class="btn-primary" id="downloadAllJSON">Tümünü indir (JSON)</button>
+            <button class="btn-primary" id="clearLocal" style="background:#2b3440">Temizle</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div>Bu kapsamlı sürüm; kod, araç ve veri şablonları içerir. Gerçek uygulama için veri kaynaklarını (LCA, yerel arıtma verileri, işçi anketleri) doğrulayın.</div>
+      <div style="margin-top:6px">© 2025 Tekstil Çözümleri — Gelişmiş demo: index.html</div>
+    </footer>
+  </div>
+
+  <!-- Kütüphaneler -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+
+  <script>
+    // --- Dil toggles (basit yaklaşım: içerik çevirisi minimal) ---
+    document.getElementById('btnEn').addEventListener('click', ()=>{ alert('İngilizce çeviri eklemeyi isterseniz, devam edebilirim. (Bu demo: ana içerik TR)'); });
+    document.getElementById('btnTr').addEventListener('click', ()=>{});
+
+    // Scroll butonları
+    document.getElementById('scrollProblems').addEventListener('click', ()=>document.getElementById('problems').scrollIntoView({behavior:'smooth'}));
+    document.getElementById('scrollTools').addEventListener('click', ()=>document.getElementById('lca').scrollIntoView({behavior:'smooth'}));
+
+    // Basit proje kaydetme
+    function loadProjects(){
+      const arr = JSON.parse(localStorage.getItem('ts_projects_v1')||'[]');
+      const div = document.getElementById('projectsList'); div.innerHTML='';
+      if(arr.length===0){ div.innerHTML='<div class="small">Kayıtlı proje yok.</div>'; return; }
+      arr.forEach((p,i)=>{
+        const el=document.createElement('div');
+        el.className='card'; el.style.marginTop='8px';
+        el.innerHTML = `
+          <strong>${p.name}</strong>
+          <div class="small">${p.desc}</div>
+          <div style="margin-top:6px;display:flex;gap:8px">
+            <button class="btn-primary" onclick="downloadProject(${i})">İndir</button>
+            <button class="btn-primary" onclick="deleteProject(${i})" style="background:#2b3440">Sil</button>
+          </div>
+        `;
+        div.appendChild(el);
+      });
+    }
+
+    document.getElementById('saveProject').addEventListener('click', ()=>{
+      const name = document.getElementById('projName').value.trim() || 'Yeni Proje';
+      const desc = document.getElementById('projDesc').value.trim() || '';
+      const targets = Array.from(document.querySelectorAll('.projTarget:checked')).map(n=>n.value);
+      const cost = document.getElementById('estCost').value.trim()||'';
+      const arr = JSON.parse(localStorage.getItem('ts_projects_v1')||'[]');
+      arr.push({name,desc,targets,cost,created:new Date().toISOString()});
+      localStorage.setItem('ts_projects_v1', JSON.stringify(arr));
+      loadProjects();
+      alert('Proje kaydedildi.');
+    });
+
+    window.downloadProject = function(idx){
+      const arr = JSON.parse(localStorage.getItem('ts_projects_v1')||'[]');
+      if(!arr[idx]) return;
+      const data = JSON.stringify(arr[idx],null,2);
+      const blob = new Blob([data],{type:'application/json'});
+      const url = URL.createObjectURL(blob);
+      const a=document.createElement('a'); a.href=url; a.download=(arr[idx].name||'project')+'.json'; a.click(); URL.revokeObjectURL(url);
+    }
+    window.deleteProject = function(idx){
+      const arr = JSON.parse(localStorage.getItem('ts_projects_v1')||'[]'); arr.splice(idx,1); localStorage.setItem('ts_projects_v1', JSON.stringify(arr)); loadProjects();
+    }
+
+    document.getElementById('exportJSON').addEventListener('click', ()=>{
+      const arr = JSON.parse(localStorage.getItem('ts_projects_v1')||'[]');
+      const blob = new Blob([JSON.stringify(arr,null,2)],{type:'application/json'});
+      const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='projects.json'; a.click();
+    });
+
+    document.getElementById('exportCSV').addEventListener('click', ()=>{
+      const arr = JSON.parse(localStorage.getItem('ts_projects_v1')||'[]');
+      if(arr.length===0){ alert('Kaydedilmiş proje yok.'); return; }
+      const keys = Object.keys(arr[0]);
+      const csvRows = arr.map(r => keys.map(k => `"${(r[k]||'').toString().replace(/"/g,'""')}"`).join(','));
+      const csv = [keys.join(',')].concat(csvRows).join(String.fromCharCode(10));
+      const blob = new Blob([csv],{type:'text/csv'});
+      const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='projects.csv'; a.click();
+    });
+
+    document.getElementById('downloadAllJSON').addEventListener('click', ()=>{
+      const arr = JSON.parse(localStorage.getItem('ts_projects_v1')||'[]'); const blob = new Blob([JSON.stringify(arr,null,2)],{type:'application/json'}); const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='all-projects.json'; a.click();
+    });
+
+    document.getElementById('clearLocal').addEventListener('click', ()=>{ if(confirm('Tüm yerel verileri silmek istiyor musunuz?')){ localStorage.removeItem('ts_projects_v1'); loadProjects(); }});
+
+    loadProjects();
+
+    // Basit LCA hesaplama
+    document.getElementById('calcLCA').addEventListener('click', ()=>{
+      const kg = parseFloat(document.getElementById('kgInput').value)||0;
+      const waterFactor = parseFloat(document.getElementById('waterFactor').value)||0;
+      const co2Factor = parseFloat(document.getElementById('co2Factor').value)||0;
+      const totalWater = (kg * waterFactor);
+      const totalCo2 = (kg * co2Factor);
+      document.getElementById('lcaResult').textContent = `Su: ${totalWater.toLocaleString()} L — CO₂e: ${totalCo2.toLocaleString()} kg`;
+    });
+
+    // Harita (Leaflet) örneği
+    const map = L.map('map', {attributionControl:false}).setView([39.92,32.85], 5);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19}).addTo(map);
+    // Örnek markerlar
+    const sampleCenters = [
+      {name:'Geri Dönüşüm Merkezi A',coords:[41.01,28.96],type:'center'},
+      {name:'Pilot Atölye B',coords:[38.42,27.14],type:'workshop'},
+      {name:'Atık Toplama Noktası C',coords:[40.98,29.03],type:'collection'}
+    ];
+    sampleCenters.forEach(s=>{ L.marker(s.coords).addTo(map).bindPopup(`<strong>${s.name}</strong><div class="small">Tür: ${s.type}</div>`); });
+
+    // Chart.js demo (örnek data)
+    const ctx = document.getElementById('impactChart').getContext('2d');
+    const demoData = {labels:['Su','Kimya','Atık','Emisyon'],datasets:[{label:'Etkiler (örnek skala)',data:[40,25,20,15]}]};
+    const impactChart = new Chart(ctx,{
+      type:'bar',
+      data: demoData,
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: function(context) {
+                return `${context.dataset.label}: ${context.parsed.y}`;
+              }
+            }
+          }
+        }
+      }
+    });
+
+    // CSV yükleyici -> basit gösterim (ilk satır etiket, sonraki veri)
+    document.getElementById('csvUpload').addEventListener('change', (e)=>{
+      const file = e.target.files[0]; if(!file) return;
+      const reader = new FileReader();
+      reader.onload = function(){
+        const text = reader.result;
+        const rows = text.trim().split(String.fromCharCode(10)).map(r=>r.split(','));
+        const labels = rows[0];
+        const vals = rows[1] ? rows[1].map(v=>parseFloat(v)) : [];
+        impactChart.data.labels = labels;
+        impactChart.data.datasets[0].data = vals;
+        impactChart.update();
+      };
+      reader.readAsText(file);
+    });
+
+    // PDF indir (jsPDF) - örnek: proje özetini PDF'e dök
+    document.getElementById('downloadZip').addEventListener('click', async ()=>{
+      const { jsPDF } = window.jspdf || {};
+      try{
+        if(!jsPDF) throw new Error('jsPDF yüklenmedi');
+        const doc = new jsPDF(); doc.setFontSize(14); doc.text('Tekstil Çözümleri - Paket İndir (Örnek)',10,20); doc.setFontSize(10); doc.text('Bu PDF demo amaçlıdır. Gerçek paket için ZIP oluşturma backend isteği gerekir.',10,30); doc.save('tekstil-paket-ozet.pdf');
+      }catch(err){ alert('PDF oluşturulamadı: '+err.message); }
+    });
+
+    // Kaynaklar butonu
+    document.getElementById('showResources').addEventListener('click', ()=>{
+      const list = `Önerilen veri ve kaynaklar (örnek):
+- LCA veri tabanları (e.g. Ecoinvent, GaBi)
+- Bölgesel su yönetimi raporları
+- İşçi hakları STK raporları
+
+(Not: Bu demo çevrimdışı çalışır; canlı kaynak bağlantısı isterseniz ekleyebilirim.)`;
+      alert(list);
+    });
+
+    // Tema toggler
+    document.getElementById('toggleDark').addEventListener('click', ()=>{ document.body.classList.toggle('light'); if(document.body.classList.contains('light')){ document.body.style.background='linear-gradient(180deg,#ffffff 0%, #f3f7fb 100%)'; document.body.style.color='#042027'; } else { document.body.style.background='linear-gradient(180deg,#041225 0%, #071827 100%)'; document.body.style.color='#e6eef6'; } });
+
+    // Open map quick
+    document.getElementById('openMap').addEventListener('click', ()=>{ document.getElementById('map').scrollIntoView({behavior:'smooth'}); setTimeout(()=>map.invalidateSize(),400); });
+
+    // Sayfa yüklendiğinde küçük iyileştirmeler
+    window.addEventListener('load', ()=>{ setTimeout(()=>{ map.invalidateSize(); },300); });
+
+  </script>
+</body>
+</html>
+<section class="pricing-section">
+<script>
+  // --- Dil çevirisi için yeni kod ---
+const translations = {
+  en: {
+    h1: "Global Textile Problems and Solutions",
+    subtitle: "Problem analysis, actionable ideas, tools, project planner and data-supported decision making.",
+    heroLead: "This one-page app covers key issues in the textile industry like water, chemical risks, waste cycle, labor rights and carbon emissions, offering project ideas, measurable KPIs, and step-by-step implementation.",
+    wizardStep1: "Step 1 — Project info",
+    wizardStep2: "Step 2 — Targeted issues",
+    wizardStep3: "Step 3 — Resources & estimated cost",
+    lcaTitle: "LCA / Simple Impact Calculator",
+    lcaLead: "Estimate environmental impacts based on fabric type, weight and production process. Default values are examples; replace with up-to-date LCA data.",
+    calcBtn: "Calculate",
+    projectsSaved: "Project saved."
+  },
+  tr: {
+    h1: "Dünya Tekstil Problemleri Ve Çözümleri",
+    subtitle: "Sorun analizi, uygulanabilir fikirler, araçlar, proje planlayıcı ve veri destekli karar verme.",
+    heroLead: "Bu tek sayfalık uygulama, tekstil sektörünün su, kimyasal risk, atık döngüsü, işçi hakları ve karbon emisyonları gibi temel sorunlarını derinlemesine ele alır; ayrıca proje fikirleri, ölçülebilir KPI'lar ve uygulama adımları sunar.",
+    wizardStep1: "Adım 1 — Proje bilgileri",
+    wizardStep2: "Adım 2 — Hedef sorunlar",
+    wizardStep3: "Adım 3 — Kaynak ve tahmini maliyet",
+    lcaTitle: "LCA / Basit Etki Hesaplayıcı",
+    lcaLead: "Kumaş tipi, kilogram ve üretim süreci gibi girdilerle kaba çevresel etki tahmini alın. *Varsayılan değerler örnektir; güncel LCA verileri ile değiştiriniz.*",
+    calcBtn: "Hesapla",
+    projectsSaved: "Proje kaydedildi."
+  }
+};
